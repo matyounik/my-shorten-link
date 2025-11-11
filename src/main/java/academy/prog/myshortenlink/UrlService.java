@@ -1,6 +1,8 @@
 package academy.prog.myshortenlink;
 
+
 import java.util.List;
+
 
 public interface UrlService {
     String shortenUrl(String url);
